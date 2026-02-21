@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services – BookMyBike</title>
+    <meta name="description"
+        content="BookMyBike services – daily, weekly, monthly rentals, corporate plans and EV bikes." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Book<span>MyBike</span></div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="services.html" class="active">Services</a>
+            <a href="about.html">About</a>
+            <a href="helpline.html">Helpline</a>
+            <a href="registration.html" class="btn-nav">Register</a>
+        </div>
+        <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1>Our <span>Services</span></h1>
+        <p>From daily commutes to long weekend rides — we have a plan for every rider.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Services</div>
+    </div>
+
+    <!-- WHAT WE OFFER -->
+    <section style="background:#fff;">
+        <div class="section-title">
+            <h2>What We Offer</h2>
+            <p>Flexible rental options designed around your lifestyle.</p>
+            <div class="line"></div>
+        </div>
+        <div class="services-list">
+            <div class="service-full-card">
+                <div class="s-icon">🛵</div>
+                <div>
+                    <h3>Daily Rental</h3>
+                    <p>Perfect for a day out or short trips. Available from just <strong>₹99/day</strong> with flexible
+                        pick-up and drop-off times.</p>
+                </div>
+            </div>
+            <div class="service-full-card">
+                <div class="s-icon">📆</div>
+                <div>
+                    <h3>Weekly Rental</h3>
+                    <p>Rent for 7 days at a discounted weekly rate. Great for travellers staying in a city for a short
+                        while.</p>
+                </div>
+            </div>
+            <div class="service-full-card">
+                <div class="s-icon">📋</div>
+                <div>
+                    <h3>Monthly Rental</h3>
+                    <p>Best value for daily commuters. Lock in a low monthly price and ride freely every single day.</p>
+                </div>
+            </div>
+            <div class="service-full-card">
+                <div class="s-icon">🏢</div>
+                <div>
+                    <h3>Corporate Rides</h3>
+                    <p>Special fleet deals for companies wanting to provide bikes to their employees. Bulk discounts
+                        available.</p>
+                </div>
+            </div>
+            <div class="service-full-card">
+                <div class="s-icon">⚡</div>
+                <div>
+                    <h3>EV / Electric Bikes</h3>
+                    <p>Eco-friendly electric scooters for zero-emission rides. Charging stations included in select
+                        cities.</p>
+                </div>
+            </div>
+            <div class="service-full-card">
+                <div class="s-icon">📦</div>
+                <div>
+                    <h3>Delivery Bikes</h3>
+                    <p>Bikes with cargo boxes for small business owners and delivery workers. Affordable and reliable.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PRICING -->
+    <section style="background:#fff;">
+        <div class="section-title">
+            <h2>Simple Pricing</h2>
+            <p>Transparent plans. No surprises. No hidden fees.</p>
+            <div class="line"></div>
+        </div>
+        <div class="pricing-table">
+            <div class="price-card">
+                <h3>Basic</h3>
+                <div class="amount">₹99 <span>/ day</span></div>
+                <ul>
+                    <li>Scooter or standard bike</li>
+                    <li>Up to 80 km/day</li>
+                    <li>Helmet included</li>
+                    <li>Basic insurance</li>
+                    <li>Email support</li>
+                </ul>
+                <a href="registration.html" class="btn-primary">Get Started</a>
+            </div>
+            <div class="price-card popular">
+                <div class="badge">Most Popular</div>
+                <h3>Commuter</h3>
+                <div class="amount">₹1,899 <span>/ month</span></div>
+                <ul>
+                    <li>Any bike of your choice</li>
+                    <li>Unlimited km</li>
+                    <li>Helmet + jacket included</li>
+                    <li>Full insurance</li>
+                    <li>Priority phone support</li>
+                </ul>
+                <a href="registration.html" class="btn-primary">Book Now</a>
+            </div>
+            <div class="price-card">
+                <h3>Corporate</h3>
+                <div class="amount">Custom</div>
+                <ul>
+                    <li>Fleet of 5+ bikes</li>
+                    <li>Dedicated account manager</li>
+                    <li>GST billing</li>
+                    <li>Full insurance</li>
+                    <li>24/7 support</li>
+                </ul>
+                <a href="helpline.html" class="btn-primary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">🏍️ Bikes in this category loading soon!</div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Book<span>MyBike</span></div>
+                <p>Making two-wheeler travel affordable, easy and fun for everyone across India.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="helpline.html">Helpline</a></li>
+                    <li><a href="registration.html">Register</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Daily Rental</a></li>
+                    <li><a href="#">Monthly Rental</a></li>
+                    <li><a href="#">Corporate Rides</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="helpline.html">📞 1800-BIKE-NOW</a></li>
+                    <li><a href="helpline.html">✉ help@bookmybike.in</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 BookMyBike. Made with ❤️ in India.</div>
+    </footer>
+
+    <script>
+        function openCategory(name) {
+            const t = document.getElementById('toast');
+            t.textContent = `🏍️ Browsing: ${name}s — Redirecting to booking...`;
+            t.classList.add('show');
+            setTimeout(() => { t.classList.remove('show'); }, 2500);
+            setTimeout(() => { window.location.href = 'registration.html'; }, 2000);
+        }
+    </script>
+</body>
+
+</html>

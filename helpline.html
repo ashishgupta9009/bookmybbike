@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Helpline – BookMyBike</title>
+    <meta name="description"
+        content="BookMyBike helpline – contact us, raise a complaint or read FAQs. We are here 24x7." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Book<span>MyBike</span></div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="helpline.html" class="active">Helpline</a>
+            <a href="registration.html" class="btn-nav">Register</a>
+        </div>
+        <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1><span>Helpline</span> & Support</h1>
+        <p>We are available 24 hours a day, 7 days a week to help you.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Helpline</div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <section style="background:#fff;">
+        <div class="contact-grid">
+            <div class="contact-info-box">
+                <h2 style="font-size:1.6rem; color:var(--secondary); margin-bottom:8px;">Get in Touch</h2>
+                <p style="color:var(--text-light); margin-bottom:20px; font-size:0.9rem;">Reach us on any of the
+                    channels below. We typically respond within 30 minutes.</p>
+                <div class="contact-item">
+                    <div class="c-icon">📞</div>
+                    <div>
+                        <h4>Call Us (Toll Free)</h4>
+                        <p>1800-BIKE-NOW (24x7)</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="c-icon">✉️</div>
+                    <div>
+                        <h4>Email Support</h4>
+                        <p>help@bookmybike.in</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="c-icon">💬</div>
+                    <div>
+                        <h4>WhatsApp Chat</h4>
+                        <p>+91 12345 09876</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="c-icon">📍</div>
+                    <div>
+                        <h4>Office Address</h4>
+                        <p>07, IT Road, Bengaluru – 5601010</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="form-card" style="box-shadow:none; max-width:100%; padding:0;">
+                <h2>Send Us a Message</h2>
+                <p>Fill the form below and our team will get back to you shortly.</p>
+                <form id="contactForm" onsubmit="sendMessage(event)">
+                    <div class="form-group">
+                        <label>Your Name *</label>
+                        <input type="text" id="cName" placeholder="e.g.  Ashish Gupta" required />
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Phone *</label>
+                            <input type="tel" id="cPhone" placeholder="+91 XXXXX XXXXX" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="cEmail" placeholder="your@email.com" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Issue Type *</label>
+                        <select id="cIssue" required>
+                            <option value="">-- Select Issue --</option>
+                            <option>Booking Problem</option>
+                            <option>Bike Condition / Maintenance</option>
+                            <option>Payment / Refund</option>
+                            <option>Account Issue</option>
+                            <option>General Inquiry</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message *</label>
+                        <textarea id="cMsg" placeholder="Describe your issue in detail..." required></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">Send Message 📨</button>
+                    <div class="success-msg" id="cSuccess">✅ Message sent! We'll contact you within 30 minutes.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+        <div class="section-title">
+            <h2>Frequently Asked Questions</h2>
+            <p>Quick answers to the most common questions from our riders.</p>
+            <div class="line"></div>
+        </div>
+        <div class="faq-wrapper">
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    How do I book a bike? <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">Register on BookMyBike, browse available bikes, select your preferred bike and
+                    dates, and confirm the booking with a secure payment. You will receive a confirmation SMS and email
+                    instantly.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    What documents do I need? <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">You need a valid Driving Licence (for geared bikes), a government-issued ID
+                    proof (Aadhar/Passport/Voter ID), and a selfie for verification. Scooters require only an ID proof
+                    and DL.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    Can I cancel my booking? <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">Yes! You can cancel up to 2 hours before your booking start time for a full
+                    refund. Cancellations within 2 hours are charged 50% of the booking amount.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    What if the bike breaks down mid-ride? <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">Call our 24x7 roadside assistance at 1800-BIKE-NOW. We will arrange a
+                    replacement bike or emergency support within 45 minutes in most cities.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    Is there a security deposit? <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">A refundable security deposit of ₹500–₹2,000 (depending on bike type) is
+                    collected at the time of booking. It is fully returned within 5 working days after the bike is
+                    safely returned.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    Are electric bikes available everywhere? <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">Electric bikes are currently available in Bengaluru, Mumbai, Pune, Hyderabad and
+                    Delhi. We are expanding to more cities rapidly. Check the booking page for current availability in
+                    your city.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Book<span>MyBike</span></div>
+                <p>Making two-wheeler travel affordable, easy and fun for everyone across India.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="helpline.html">Helpline</a></li>
+                    <li><a href="registration.html">Register</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Daily Rental</a></li>
+                    <li><a href="services.html">Monthly Rental</a></li>
+                    <li><a href="services.html">Corporate Rides</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="#">📞 1800-BIKE-NOW</a></li>
+                    <li><a href="#">✉ help@bookmybike.in</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 BookMyBike. Made with ❤️ in India.</div>
+    </footer>
+
+    <script>
+        function toggleFAQ(el) {
+            el.classList.toggle('open');
+            const answer = el.nextElementSibling;
+            answer.classList.toggle('open');
+            // Close others
+            document.querySelectorAll('.faq-question').forEach(q => {
+                if (q !== el) {
+                    q.classList.remove('open');
+                    q.nextElementSibling.classList.remove('open');
+                }
+            });
+        }
+
+        function sendMessage(e) {
+            e.preventDefault();
+            const name = document.getElementById('cName').value.trim();
+            const phone = document.getElementById('cPhone').value.trim();
+            const issue = document.getElementById('cIssue').value;
+            if (!name || !phone || !issue) return;
+
+            document.getElementById('cSuccess').style.display = 'block';
+            document.getElementById('contactForm').reset();
+
+            const t = document.getElementById('toast');
+            t.textContent = `📩 Hi ${name}! We received your message and will call you soon.`;
+            t.classList.add('show');
+            setTimeout(() => t.classList.remove('show'), 4000);
+        }
+    </script>
+</body>
+
+</html>

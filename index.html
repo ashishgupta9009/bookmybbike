@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookMyBike – Ride Your Way</title>
+    <meta name="description"
+        content="BookMyBike – Rent or book a bike easily. Affordable, fast, and safe two-wheeler rentals for everyone." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Book<span>MyBike</span></div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="helpline.html">Helpline</a>
+            <a href="registration.html" class="btn-nav">Register</a>
+        </div>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Ride Smarter with <span>BookMyBike</span></h1>
+            <p>Your favourite two‑wheeler, just a tap away. Affordable daily, weekly and monthly rentals across your
+                city.</p>
+            <div class="hero-btns">
+                <a href="registration.html" class="btn-primary">Book a Bike</a>
+                <a href="services.html" class="btn-outline">Our Services</a>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search city or bike type..." />
+                <button onclick="searchBike()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-strip">
+        <div class="stat-item">
+            <h3>500+</h3>
+            <p>Bikes Available</p>
+        </div>
+        <div class="stat-item">
+            <h3>20+</h3>
+            <p>Cities Covered</p>
+        </div>
+        <div class="stat-item">
+            <h3>10k+</h3>
+            <p>Happy Riders</p>
+        </div>
+        <div class="stat-item">
+            <h3>4.8 ⭐</h3>
+            <p>Average Rating</p>
+        </div>
+    </div>
+
+    <!-- WHY US -->
+    <section style="background:#fff;">
+        <div class="section-title">
+            <h2>Why Choose BookMyBike?</h2>
+            <p>Simple, affordable and reliable bike rentals made for everyday people.</p>
+            <div class="line"></div>
+        </div>
+        <div class="cards-grid">
+            <div class="card">
+                <span class="card-icon">💰</span>
+                <h3>Budget Friendly</h3>
+                <p>Starting from just ₹99/day. Transparent pricing with no hidden charges.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🔑</span>
+                <h3>Easy Booking</h3>
+                <p>Book in under 2 minutes. Pick up at our stations or get home delivery.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🛡️</span>
+                <h3>Fully Insured</h3>
+                <p>Every bike is insured and serviced. Ride with complete peace of mind.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">📍</span>
+                <h3>Wide Coverage</h3>
+                <p>Available in 20+ cities with 100+ pickup points across each city.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPULAR BIKES -->
+    <section>
+        <div class="section-title">
+            <h2>Popular Bikes</h2>
+            <p>Choose from our top picks — well-maintained and ready to ride.</p>
+            <div class="line"></div>
+        </div>
+        <div class="cards-grid" id="bikeGrid">
+            <!-- Bikes inserted by JS -->
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section style="background:#fff;">
+        <div class="section-title">
+            <h2>How It Works</h2>
+            <p>Three easy steps to get you on the road.</p>
+            <div class="line"></div>
+        </div>
+        <div class="cards-grid">
+            <div class="card">
+                <span class="card-icon">📝</span>
+                <h3>Step 1 – Register</h3>
+                <p>Create your free account in seconds. Just your name, phone and ID proof.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🔍</span>
+                <h3>Step 2 – Choose a Bike</h3>
+                <p>Browse available bikes by type, price or location and pick yours.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🚴</span>
+                <h3>Step 3 – Ride Away!</h3>
+                <p>Confirm booking, pay securely and start your ride. It's that simple!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">🚫 No bikes found for that search. Try another city!</div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Book<span>MyBike</span></div>
+                <p>Making two-wheeler travel affordable, easy and fun for everyone across India.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="helpline.html">Helpline</a></li>
+                    <li><a href="registration.html">Register</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Daily Rental</a></li>
+                    <li><a href="services.html">Monthly Rental</a></li>
+                    <li><a href="services.html">Corporate Rides</a></li>
+                    <li><a href="services.html">Delivery Bikes</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="helpline.html">📞 1800-BIKE-NOW</a></li>
+                    <li><a href="helpline.html">✉ help@bookmybike.in</a></li>
+                    <li><a href="helpline.html">📍 Support Center</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 BookMyBike. Made with ❤️ in India.</div>
+    </footer>
+
+    <script>
+        // Hamburger menu toggle
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('open');
+        }
+
+        // Bike data
+        const bikes = [
+            { name: 'Honda Activa 6G', emoji: '🛵', price: '₹149/day', rating: '⭐ 4.8 (320 reviews)' },
+            { name: 'Royal Enfield 350', emoji: '🏍️', price: '₹499/day', rating: '⭐ 4.9 (185 reviews)' },
+            { name: 'TVS Jupiter', emoji: '🛵', price: '₹129/day', rating: '⭐ 4.7 (210 reviews)' },
+            { name: 'Bajaj Pulsar 150', emoji: '🏍️', price: '₹249/day', rating: '⭐ 4.6 (145 reviews)' },
+            { name: 'Hero Splendor+', emoji: '🏍️', price: '₹99/day', rating: '⭐ 4.5 (270 reviews)' },
+            { name: 'Ather 450X (EV)', emoji: '⚡', price: '₹299/day', rating: '⭐ 4.9 (98 reviews)' },
+        ];
+
+        function renderBikes(data) {
+            const grid = document.getElementById('bikeGrid');
+            grid.innerHTML = data.map(b => `
+      <div class="bike-card">
+        <div class="bike-img">${b.emoji}</div>
+        <div class="bike-info">
+          <h3>${b.name}</h3>
+          <div class="price">${b.price}</div>
+          <div class="rating">${b.rating}</div>
+          <button class="book-btn" onclick="bookBike('${b.name}')">Book Now →</button>
+        </div>
+      </div>`).join('');
+        }
+
+        function bookBike(name) {
+            window.location.href = `registration.html?bike=${encodeURIComponent(name)}`;
+        }
+
+        function searchBike() {
+            const q = document.getElementById('searchInput').value.trim().toLowerCase();
+            if (!q) { renderBikes(bikes); return; }
+            const filtered = bikes.filter(b => b.name.toLowerCase().includes(q));
+            if (filtered.length) { renderBikes(filtered); }
+            else { showToast(); }
+        }
+
+        function showToast() {
+            const t = document.getElementById('toast');
+            t.classList.add('show');
+            setTimeout(() => t.classList.remove('show'), 3000);
+        }
+
+        // Enter key triggers search
+        document.getElementById('searchInput').addEventListener('keyup', e => {
+            if (e.key === 'Enter') searchBike();
+        });
+
+        renderBikes(bikes);
+    </script>
+</body>
+
+</html>

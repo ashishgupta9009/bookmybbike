@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register – BookMyBike</title>
+    <meta name="description"
+        content="Create your free BookMyBike account and start booking bikes in your city today." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Book<span>MyBike</span></div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="helpline.html">Helpline</a>
+            <a href="registration.html" class="btn-nav active">Register</a>
+        </div>
+        <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1>Create Your <span>Account</span></h1>
+        <p>Join 10,000+ riders. It only takes 2 minutes.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Registration</div>
+    </div>
+
+    <!-- REG WRAPPER -->
+    <section>
+        <div class="reg-wrapper">
+            <!-- BENEFITS -->
+            <div class="reg-benefits">
+                <h2>Why Register?</h2>
+                <div class="benefit-item">
+                    <div class="b-icon">🎉</div>
+                    <div>
+                        <h4>Welcome Offer</h4>
+                        <p>Get ₹100 off on your first ride when you sign up today.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="b-icon">⚡</div>
+                    <div>
+                        <h4>Instant Booking</h4>
+                        <p>Skip the queue. Book any bike in under 60 seconds from your account.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="b-icon">📊</div>
+                    <div>
+                        <h4>Ride History</h4>
+                        <p>Track all your past bookings, receipts and mileage in one place.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="b-icon">🏆</div>
+                    <div>
+                        <h4>Loyalty Rewards</h4>
+                        <p>Earn BikePoints on every ride. Redeem for free rides and discounts.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="b-icon">🔒</div>
+                    <div>
+                        <h4>Secure Payments</h4>
+                        <p>Pay via UPI, card, or wallet. 100% encrypted and safe transactions.</p>
+                    </div>
+                </div>
+
+                <!-- STEP PROGRESS (decorative) -->
+                <div
+                    style="margin-top:30px; padding:20px; background:var(--white); border-radius:var(--radius); box-shadow:var(--shadow);">
+                    <p style="font-size:0.85rem; color:var(--text-light); margin-bottom:12px; font-weight:600;">
+                        Registration Steps</p>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <div id="step1Dot"
+                            style="width:28px;height:28px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:0.8rem;font-weight:700;">
+                            1</div>
+                        <div style="flex:1;height:3px;background:var(--primary);border-radius:2px;" id="line1"></div>
+                        <div id="step2Dot"
+                            style="width:28px;height:28px;border-radius:50%;background:#ddd;color:var(--text-light);display:flex;align-items:center;justify-content:center;font-size:0.8rem;font-weight:700;">
+                            2</div>
+                        <div style="flex:1;height:3px;background:#ddd;border-radius:2px;" id="line2"></div>
+                        <div id="step3Dot"
+                            style="width:28px;height:28px;border-radius:50%;background:#ddd;color:var(--text-light);display:flex;align-items:center;justify-content:center;font-size:0.8rem;font-weight:700;">
+                            3</div>
+                    </div>
+                    <div
+                        style="display:flex;justify-content:space-between;margin-top:6px;font-size:0.75rem;color:var(--text-light);">
+                        <span>Personal Info</span><span>Bike & Date</span><span>Confirm</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- REGISTRATION FORM -->
+            <div class="form-card">
+                <h2>Create Free Account</h2>
+                <p>Fill in your details below to get started.</p>
+
+                <!-- STEP 1 -->
+                <div id="step1" class="reg-step">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name *</label>
+                            <input type="text" id="rFirst" placeholder="Ashish" />
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name *</label>
+                            <input type="text" id="rLast" placeholder="Gupta" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" id="rEmail" placeholder="ashish@example.com" />
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" id="rPhone" placeholder="+91 98123 98765" />
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Password *</label>
+                            <input type="password" id="rPass" placeholder="Min. 6 characters" />
+                        </div>
+                        <div class="form-group">
+                            <label>Confirm Password *</label>
+                            <input type="password" id="rConfirm" placeholder="Repeat password" />
+                        </div>
+                    </div>
+                    <button class="form-submit" onclick="goStep2()">Next →</button>
+                </div>
+
+                <!-- STEP 2 -->
+                <div id="step2" class="reg-step" style="display:none;">
+                    <div class="form-group">
+                        <label>Select City *</label>
+                        <select id="rCity">
+                            <option value="">-- Your City --</option>
+                            <option>Bengaluru</option>
+                            <option>Mumbai</option>
+                            <option>Pune</option>
+                            <option>Delhi</option>
+                            <option>Hyderabad</option>
+                            <option>Chennai</option>
+                            <option>Ahmedabad</option>
+                            <option>Jaipur</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Preferred Bike Type</label>
+                        <select id="rBikeType">
+                            <option value="">-- No preference --</option>
+                            <option>Scooter (Automatic)</option>
+                            <option>Standard Bike (100–150cc)</option>
+                            <option>Sports Bike</option>
+                            <option>Cruiser / Royal Enfield</option>
+                            <option>Electric Bike / EV</option>
+                            <option>Cargo / Delivery Bike</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Start Date *</label>
+                            <input type="date" id="rStart" />
+                        </div>
+                        <div class="form-group">
+                            <label>End Date *</label>
+                            <input type="date" id="rEnd" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Do you have a valid Driving Licence?</label>
+                        <select id="rDl">
+                            <option value="yes">Yes, I have a DL</option>
+                            <option value="no">No DL (scooter only)</option>
+                        </select>
+                    </div>
+                    <div style="display:flex;gap:12px;">
+                        <button class="form-submit" style="background:#888;" onclick="goStep1()">← Back</button>
+                        <button class="form-submit" onclick="goStep3()">Next →</button>
+                    </div>
+                </div>
+
+                <!-- STEP 3 -->
+                <div id="step3" class="reg-step" style="display:none;">
+                    <div
+                        style="background:#fff8f0; border-radius:8px; padding:18px; margin-bottom:20px; border:1px solid #ffd6a5;">
+                        <p style="font-size:0.88rem; color:var(--secondary); font-weight:600; margin-bottom:10px;">📋
+                            Booking Summary</p>
+                        <div id="summaryText" style="font-size:0.87rem; color:var(--text-light); line-height:2;"></div>
+                    </div>
+                    <div class="form-group">
+                        <label>Promo Code (optional)</label>
+                        <input type="text" id="rPromo" placeholder="NEWBIKE100" />
+                    </div>
+                    <div class="form-group">
+                        <label>Payment Method *</label>
+                        <select id="rPay">
+                            <option>UPI (GPay / PhonePe / Paytm)</option>
+                            <option>Credit / Debit Card</option>
+                            <option>Net Banking</option>
+                            <option>Pay at Pickup</option>
+                        </select>
+                    </div>
+                    <div style="font-size:0.8rem; color:var(--text-light); margin-bottom:16px;">
+                        <input type="checkbox" id="rTerms" />
+                        <label for="rTerms"> I agree to the <a href="helpline.html" style="color:var(--primary);">Terms
+                                & Conditions</a> and Privacy Policy.</label>
+                    </div>
+                    <div style="display:flex;gap:12px;">
+                        <button class="form-submit" style="background:#888;" onclick="goStep2()">← Back</button>
+                        <button class="form-submit" onclick="confirmBooking()">Confirm Booking 🎉</button>
+                    </div>
+                    <div class="success-msg" id="regSuccess">🎉 Registration Successful! Your bike is booked. Check your
+                        email for details.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Book<span>MyBike</span></div>
+                <p>Making two-wheeler travel affordable, easy and fun for everyone across India.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="helpline.html">Helpline</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Daily Rental</a></li>
+                    <li><a href="services.html">Monthly Rental</a></li>
+                    <li><a href="services.html">Corporate Rides</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="helpline.html">📞 1800-BIKE-NOW</a></li>
+                    <li><a href="helpline.html">✉ help@bookmybike.in</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 BookMyBike. Made with ❤️ in India.</div>
+    </footer>
+
+    <script>
+        // Pre-fill bike from URL param
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('bike')) {
+            const bikeType = document.getElementById('rBikeType');
+            // try to match
+        }
+
+        // Set today as min date
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('rStart').min = today;
+        document.getElementById('rEnd').min = today;
+
+        function showToast(msg) {
+            const t = document.getElementById('toast');
+            t.textContent = msg;
+            t.classList.add('show');
+            setTimeout(() => t.classList.remove('show'), 3500);
+        }
+
+        function updateStepDot(step) {
+            ['step1Dot', 'step2Dot', 'step3Dot'].forEach((id, i) => {
+                const d = document.getElementById(id);
+                if (i < step) {
+                    d.style.background = 'var(--primary)';
+                    d.style.color = '#fff';
+                } else if (i === step) {
+                    d.style.background = 'var(--primary)';
+                    d.style.color = '#fff';
+                } else {
+                    d.style.background = '#ddd';
+                    d.style.color = 'var(--text-light)';
+                }
+            });
+            document.getElementById('line1').style.background = step >= 1 ? 'var(--primary)' : '#ddd';
+            document.getElementById('line2').style.background = step >= 2 ? 'var(--primary)' : '#ddd';
+        }
+
+        function goStep1() {
+            document.getElementById('step1').style.display = 'block';
+            document.getElementById('step2').style.display = 'none';
+            document.getElementById('step3').style.display = 'none';
+            updateStepDot(0);
+        }
+
+        function goStep2() {
+            const first = document.getElementById('rFirst').value.trim();
+            const last = document.getElementById('rLast').value.trim();
+            const email = document.getElementById('rEmail').value.trim();
+            const phone = document.getElementById('rPhone').value.trim();
+            const pass = document.getElementById('rPass').value;
+            const conf = document.getElementById('rConfirm').value;
+            if (!first || !last || !email || !phone) { showToast('⚠️ Please fill all required fields.'); return; }
+            if (pass.length < 6) { showToast('⚠️ Password must be at least 6 characters.'); return; }
+            if (pass !== conf) { showToast('⚠️ Passwords do not match!'); return; }
+            document.getElementById('step1').style.display = 'none';
+            document.getElementById('step2').style.display = 'block';
+            document.getElementById('step3').style.display = 'none';
+            updateStepDot(1);
+        }
+
+        function goStep3() {
+            const city = document.getElementById('rCity').value;
+            const start = document.getElementById('rStart').value;
+            const end = document.getElementById('rEnd').value;
+            if (!city) { showToast('⚠️ Please select a city.'); return; }
+            if (!start || !end) { showToast('⚠️ Please select start and end dates.'); return; }
+            if (end < start) { showToast('⚠️ End date cannot be before start date.'); return; }
+
+            const name = document.getElementById('rFirst').value + ' ' + document.getElementById('rLast').value;
+            const bike = document.getElementById('rBikeType').value || 'No preference';
+
+            // Calculate days
+            const days = Math.max(1, Math.round((new Date(end) - new Date(start)) / 86400000));
+
+            document.getElementById('summaryText').innerHTML = `
+      <strong>Name:</strong> ${name}<br>
+      <strong>City:</strong> ${city}<br>
+      <strong>Bike:</strong> ${bike}<br>
+      <strong>Duration:</strong> ${start} → ${end} (${days} day${days > 1 ? 's' : ''})<br>
+      <strong>Welcome Discount:</strong> ₹100 off 🎁
+    `;
+            document.getElementById('step1').style.display = 'none';
+            document.getElementById('step2').style.display = 'none';
+            document.getElementById('step3').style.display = 'block';
+            updateStepDot(2);
+        }
+
+        function confirmBooking() {
+            const terms = document.getElementById('rTerms').checked;
+            if (!terms) { showToast('⚠️ Please agree to the Terms & Conditions.'); return; }
+            const name = document.getElementById('rFirst').value + ' ' + document.getElementById('rLast').value;
+            document.getElementById('regSuccess').style.display = 'block';
+            showToast(`🎉 Welcome, ${name}! Your bike is booked. Enjoy your ride!`);
+        }
+
+        updateStepDot(0);
+    </script>
+</body>
+
+</html>
